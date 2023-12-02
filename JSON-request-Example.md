@@ -2,8 +2,12 @@
 
 ## Recipe
 
-### Create Receipt
-Note: need to provide auth header
+`http://localhost:8080/api/recipe`
+
+### **POST** - Create Receipt
+
+Note: need to provide *Authorization* header
+
 
 ```
 {
@@ -19,3 +23,7 @@ Note: need to provide auth header
     ]
 }
 ```
+
+### **GET** - Get All Receipts
+
+Note: need to provide *Authorization* header

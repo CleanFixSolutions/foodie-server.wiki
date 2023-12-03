@@ -11,19 +11,19 @@ Note: need to provide *Authorization* header
 
 ```
 {
-    "recipeBlockDtoList":[
+    "recipe_blocks":[
         {
-            "blockType":"TEXTA",
+            "block_type":"TEXT",
             "content":"This amazing pasta..."
         },
                 {
-            "blockType":"TEXT",
+            "block_type":"TEXT",
             "content":"Block 2"
         }
     ]
 }
 ```
 
-### **GET** - Get All Receipts
+### **GET** - Get All Recipes
 
 Note: need to provide *Authorization* header

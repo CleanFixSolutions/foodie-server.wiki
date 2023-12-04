@@ -46,7 +46,7 @@ you need to send **at least one** of these fields:
 
 `http://localhost:8080/api/recipe`
 
-### **POST** - Create Receipt
+### **POST** - Create Recipe
 
 Note: need to provide *Authorization* header
 
